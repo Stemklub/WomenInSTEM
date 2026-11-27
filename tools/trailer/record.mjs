@@ -20,7 +20,7 @@ const FRAME_MS = 1000 / FPS;
 
 const server = spawn('npx', ['vite', 'preview', '--port', '4177', '--strictPort'], { stdio: 'pipe' });
 await new Promise((res) => { server.stdout.on('data', (d) => { if (String(d).includes('4177')) res(); }); setTimeout(res, 6000); });
-const URL = 'http://localhost:4177/Women_STEM/';
+const URL = 'http://localhost:4177/WomenInSTEM/';
 
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 const context = await browser.newContext({ viewport: { width: 540, height: 960 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
@@ -201,7 +201,7 @@ await ev(() => {
     <div class="logo">STEM<br>IS FOR<br>YOU</div>
     <div class="sub">A free 3D museum escape game about women who changed science</div>
     <div class="sub">Phone · tablet · classroom projector</div>
-    <div class="url">snezaaaa.github.io/Women_STEM</div>`;
+    <div class="url">stemklub.github.io/WomenInSTEM</div>`;
   document.body.append(d);
 });
 await rec(3.6);

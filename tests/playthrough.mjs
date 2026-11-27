@@ -1,5 +1,5 @@
 // Automated full play-through of STEM IS FOR YOU.
-//   npm run build && npm test           (tests the production build under /Women_STEM/)
+//   npm run build && npm test           (tests the production build under /WomenInSTEM/)
 //   node tests/playthrough.mjs <url>    (tests any running instance)
 // Needs Playwright with Chromium:  npm i -D playwright && npx playwright install chromium
 import { createRequire } from 'module';
@@ -26,7 +26,7 @@ if (!url) {
     server.stdout.on('data', (d) => { if (String(d).includes('4173')) res(); });
     setTimeout(res, 6000);
   });
-  url = 'http://localhost:4173/Women_STEM/';
+  url = 'http://localhost:4173/WomenInSTEM/';
 }
 
 const results = [];

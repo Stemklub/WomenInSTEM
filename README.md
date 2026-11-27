@@ -23,7 +23,7 @@ Production build:
 
 ```bash
 npm run build        # outputs to dist/
-npm run preview      # serves dist/ at http://localhost:4173/Women_STEM/
+npm run preview      # serves dist/ at http://localhost:4173/WomenInSTEM/
 ```
 
 ## Edit the game content (no coding needed)
@@ -126,9 +126,9 @@ The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) b
 
 One-time setup in the repository:
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-2. Push to `main`. After about a minute the game is live at `https://<user>.github.io/<repo>/`, for example <https://snezaaaa.github.io/Women_STEM/>.
+2. Push to `main`. After about a minute the game is live at `https://<user>.github.io/<repo>/`, for example <https://stemklub.github.io/WomenInSTEM/>.
 
-The Vite `base` path comes from the repository name automatically (`BASE_PATH=/<repo>/` in the workflow, default `/Women_STEM/`). For a custom domain or a user site at the root, set `BASE_PATH=/`.
+The Vite `base` path comes from the repository name automatically (`BASE_PATH=/<repo>/` in the workflow, default `/WomenInSTEM/`). For a custom domain or a user site at the root, set `BASE_PATH=/`.
 
 ## Automated play-through test
 
